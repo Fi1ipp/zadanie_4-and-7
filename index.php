@@ -17,10 +17,10 @@
         </div>
       <nav class="main-nav">
         <ul class="main-menu" id="main-menu">
-            <li><a href="index.html">Domov</a></li>
-            <li><a href="portfolio.html">Portfólio</a></li>
-            <li><a href="qna.html">Q&A</a></li>
-            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="index.php">Domov</a></li>
+            <li><a href="portfolio.php">Portfólio</a></li>
+            <li><a href="qna.php">Q&A</a></li>
+            <li><a href="kontakt.php">Kontakt</a></li>
         </ul>
         <a class="hamburger" id="hamburger">
             <i class="fa fa-bars"></i>
@@ -30,26 +30,10 @@
     
     <main>
       <section class="slides-container">
-        <div class="slide fade">
-          <img src="img/banner1.jpg">
-          <div class="slide-text">
-            Prvý nadpis
-          </div>
-        </div>
-        
-        <div class="slide fade">
-          <img src="img/banner2.jpg">
-          <div class="slide-text">
-            Druhý nadpis
-          </div>
-        </div>
-        
-        <div class="slide fade">
-          <img src="img/banner3.jpg">
-          <div class="slide-text">
-            Tretí nadpis
-          </div>
-        </div>
+        <?php
+          include_once "functions.php";
+          generateSlides("img/banners")
+        ?>
         
         <a id="prev" class="prev">❮</a>
         <a id="next" class="next">❯</a>

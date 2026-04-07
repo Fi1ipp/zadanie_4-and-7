@@ -1,0 +1,7 @@
+{
+"text_banner": {
+  "banner1.jpg": ["Prvý nadpis", "portfolio.php"],
+  "banner2.jpg": ["Druhý nadpis", "qna.php"],
+  "banner3.jpg": ["Tretí nadpis", "kontakt.php"]
+}
+}
