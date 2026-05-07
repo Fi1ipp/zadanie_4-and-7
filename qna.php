@@ -39,21 +39,18 @@
           <p><strong><em>Elit culpa id mollit irure sit. Ex ut et ea esse culpa officia ea incididunt elit velit veniam qui. Mollit deserunt culpa incididunt laborum commodo in culpa.</em></strong></p>
         </div>
       </div>
+      <?php 
+      require "db/QNA.php";
+      $banan = new QnA();
+      $banan->insertQnA();
+      ?>
     </section>
       <section class="container">
-      <div class="accordion">
-        <div class="question">Otázka 1</div>
-        <div class="answer">Odpoveď 1</div>
-      </div>
-      <div class="accordion">
-        <div class="question">Otázka 2</div>
-        <div class="answer">Odpoveď 2</div>
-      </div>
-      <div class="accordion">
-        <div class="question">Otázka 3</div>
-        <div class="answer">Odpoveď 3</div>
-      </div>
-    </section>
+        <?php 
+          $banan = new QnA();
+          $banan->displayQnA();
+        ?>
+      </section>
     </section>
   </div>
   </main>
